@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-I am a passionate **Flutter Developer** with 4+ years of experience building scalable and high-performance mobile apps.  
+I am a passionate **Flutter Developer** with 3.5+ years of experience building scalable and high-performance mobile apps.  
 I focus on writing clean code, crafting smooth UI/UX, and delivering production-quality apps with strong architecture.
 
 - 👨‍💻 Building complete apps using **Flutter, Firebase, Supabase, REST APIs**  
